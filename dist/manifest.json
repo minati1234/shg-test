@@ -1,0 +1,16 @@
+{
+  "name": "SHG Sakhi - Self-Help Group Manager",
+  "short_name": "SHG Sakhi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "description": "Offline-first rural Self-Help Group ledger, loans, KYC, meetings, and bank linkage.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%230f766e'/%3E%3Ctext x='64' y='82' font-size='64' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E%E2%82%B9%3C/text%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
