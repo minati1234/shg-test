@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build artifacts
+client/dist/
+dist/
+
+# Local SQLite database & runtime uploads
+server/data/*.sqlite
+server/data/*.sqlite-wal
+server/data/*.sqlite-shm
+server/uploads/registers/*
+server/uploads/kyc/*
+!server/uploads/registers/.gitkeep
+!server/uploads/kyc/.gitkeep
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
